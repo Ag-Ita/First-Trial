@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --accent-color: #06b6d4;
+  --accent-rgb: 6, 182, 212;
+  --primary-color: #3b82f6;
+}
+
+/* Seamless Material You Android 13 overrides */
+.text-cyan-400 {
+  color: var(--accent-color) !important;
+}
+.text-cyan-200 {
+  color: rgba(var(--accent-rgb), 0.8) !important;
+}
+.border-cyan-400 {
+  border-color: var(--accent-color) !important;
+}
+.border-cyan-500\/10 {
+  border-color: rgba(var(--accent-rgb), 0.1) !important;
+}
+.border-cyan-400\/30 {
+  border-color: rgba(var(--accent-rgb), 0.3) !important;
+}
+.bg-cyan-[#22d3ee] {
+  background-color: var(--accent-color) !important;
+}
+.bg-cyan-950 {
+  background-color: rgba(var(--accent-rgb), 0.1) !important;
+}
+.bg-cyan-500 {
+  background-color: var(--accent-color) !important;
+}
+.text-blue-400 {
+  color: var(--primary-color) !important;
+}
+.border-blue-500\/45 {
+  border-color: rgba(var(--accent-rgb), 0.45) !important;
+}
+.border-blue-400 {
+  border-color: var(--accent-color) !important;
+}
+.text-cyan-300 {
+  color: rgba(var(--accent-rgb), 0.9) !important;
+}
+.bg-indigo-950 {
+  background-color: rgba(var(--accent-rgb), 0.15) !important;
+}
+.text-indigo-400 {
+  color: var(--accent-color) !important;
+}
+.border-indigo-800 {
+  border-color: rgba(var(--accent-rgb), 0.5) !important;
+}
+.accent-theme-pulsar {
+  box-shadow: 0 0 15px rgba(var(--accent-rgb), 0.6) !important;
+}

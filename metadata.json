@@ -1,0 +1,11 @@
+{
+  "name": "Aegis System Companion",
+  "description": "A fully featured personal system companion and telemetry analytical dashboard providing offline sensor mappings, battery health diagnostics, face engagement sensing, file media streaming, and cognitive learning predictive intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
